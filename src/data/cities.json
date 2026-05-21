@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Tokyo",
+    "country": "Japan",
+    "population": 13960000,
+    "timezone": "UTC+9",
+    "language": "Japanese",
+    "currency": "JPY",
+    "emoji": "🗼",
+    "description": "The world's most populous metropolis, known for its ultramodern architecture and rich cultural heritage."
+  },
+  {
+    "id": 2,
+    "name": "New York",
+    "country": "USA",
+    "population": 8336817,
+    "timezone": "UTC-5",
+    "language": "English",
+    "currency": "USD",
+    "emoji": "🗽",
+    "description": "The city that never sleeps — a global hub for finance, art, fashion, and entertainment."
+  },
+  {
+    "id": 3,
+    "name": "Paris",
+    "country": "France",
+    "population": 2161000,
+    "timezone": "UTC+1",
+    "language": "French",
+    "currency": "EUR",
+    "emoji": "🗼",
+    "description": "The City of Light, famous for its art, cuisine, fashion, and the iconic Eiffel Tower."
+  },
+  {
+    "id": 4,
+    "name": "Dubai",
+    "country": "UAE",
+    "population": 3604029,
+    "timezone": "UTC+4",
+    "language": "Arabic",
+    "currency": "AED",
+    "emoji": "🌇",
+    "description": "A futuristic desert city known for luxury shopping, ultramodern architecture, and a lively nightlife scene."
+  },
+  {
+    "id": 5,
+    "name": "London",
+    "country": "UK",
+    "population": 8982000,
+    "timezone": "UTC+0",
+    "language": "English",
+    "currency": "GBP",
+    "emoji": "🎡",
+    "description": "A diverse and vibrant capital city blending centuries of history with a cutting-edge modern culture."
+  },
+  {
+    "id": 6,
+    "name": "Sydney",
+    "country": "Australia",
+    "population": 5312000,
+    "timezone": "UTC+11",
+    "language": "English",
+    "currency": "AUD",
+    "emoji": "🦘",
+    "description": "Australia's largest city, celebrated for its stunning harbour, Opera House, and outdoor lifestyle."
+  },
+  {
+    "id": 7,
+    "name": "Istanbul",
+    "country": "Turkey",
+    "population": 15460000,
+    "timezone": "UTC+3",
+    "language": "Turkish",
+    "currency": "TRY",
+    "emoji": "🕌",
+    "description": "A transcontinental city straddling Europe and Asia, rich in history, culture, and breathtaking architecture."
+  },
+  {
+    "id": 8,
+    "name": "Toronto",
+    "country": "Canada",
+    "population": 2930000,
+    "timezone": "UTC-5",
+    "language": "English",
+    "currency": "CAD",
+    "emoji": "🍁",
+    "description": "Canada's largest city and a multicultural powerhouse known for its diversity, arts, and financial district."
+  }
+]
